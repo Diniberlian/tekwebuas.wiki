@@ -9,6 +9,7 @@ Halaman yang akan dibuat adalah login jadi user akan login dengan username dan p
 ![image](https://user-images.githubusercontent.com/62317647/88668391-c0a3e280-d10c-11ea-98d6-2d81e2350c4b.png)
 
 **3. Menggabungkan Login ( ng g c login ) pada cmd**
+
 ![image](https://user-images.githubusercontent.com/62317647/88670395-33ae5880-d10f-11ea-92bb-a610f5aa0972.png)
 
 ![image](https://user-images.githubusercontent.com/62317647/88669830-97845180-d10e-11ea-8626-1268c1fab718.png)
