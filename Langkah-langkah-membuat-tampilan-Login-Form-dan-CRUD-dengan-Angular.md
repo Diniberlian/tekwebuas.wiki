@@ -68,6 +68,8 @@ Sebelum di Edit
 
 ![image](https://user-images.githubusercontent.com/62317647/88674933-98b87d00-d114-11ea-8a8a-3d6b64607e0c.png)
 
+Sesudah di Edit
+
 ![image](https://user-images.githubusercontent.com/62317647/88675001-ab32b680-d114-11ea-84ce-b28f0f0cbc06.png)
 
 
