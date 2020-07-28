@@ -54,6 +54,8 @@ Halaman yang akan dibuat adalah login jadi user akan login dengan username dan p
 
 ![image](https://user-images.githubusercontent.com/62317647/88674135-a588a100-d113-11ea-8359-42366f955836.png)
 
+**Detail Alamat Data**
+
 ![image](https://user-images.githubusercontent.com/62317647/88674434-031ced80-d114-11ea-8568-0fccd6a4f17a.png)
 
 **Konfirmasi Hapus**
