@@ -40,15 +40,13 @@ Halaman yang akan dibuat adalah login jadi user akan login dengan username dan p
 
 ![image](https://user-images.githubusercontent.com/62317647/88672476-b46e5400-d111-11ea-8594-19cf8c3675a0.png)
 
-**11. Tulis kode pada tampilan login di login.component.html **
+**11. Tulis kode pada tampilan login di login.component.html**
 
 ![image](https://user-images.githubusercontent.com/62317647/88672754-04e5b180-d112-11ea-8fa7-a0c005794de3.png)
 
 **12. Hasil Tampilan**
 
 ![image](https://user-images.githubusercontent.com/62317647/88673087-6574ee80-d112-11ea-9c28-0814ed0631d1.png)
-
-![image](https://user-images.githubusercontent.com/62317647/88673314-a7059980-d112-11ea-9321-7e58a0995aab.png)
 
 ![image](https://user-images.githubusercontent.com/62317647/88673314-a7059980-d112-11ea-9321-7e58a0995aab.png)
 
@@ -61,6 +59,15 @@ Halaman yang akan dibuat adalah login jadi user akan login dengan username dan p
 **Konfirmasi Hapus**
 
 ![image](https://user-images.githubusercontent.com/62317647/88674556-28116080-d114-11ea-9013-2cf958cbbf2b.png)
+
+**Edit**
+
+Sebelum di Edit
+
+![image](https://user-images.githubusercontent.com/62317647/88674933-98b87d00-d114-11ea-8a8a-3d6b64607e0c.png)
+
+![image](https://user-images.githubusercontent.com/62317647/88675001-ab32b680-d114-11ea-84ce-b28f0f0cbc06.png)
+
 
 
 
